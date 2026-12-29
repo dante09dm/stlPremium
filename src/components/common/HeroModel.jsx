@@ -29,7 +29,7 @@ const HeroModel = () => {
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const scene = new THREE.Scene();
     const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 50);
-    camera.position.set(0, 0.55, 2.6);
+    camera.position.set(0, 1.35, 2.2);
     camera.lookAt(0, 0, 0);
 
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
@@ -130,7 +130,7 @@ const HeroModel = () => {
   return (
     <div className="hero-model">
       <div
-        aria-label="Modelo 3D de un pulpito. Arrastrá para girarlo."
+        aria-label="Modelo 3D de un pulpo articulado. Arrastrá para girarlo."
         className="hero-model-canvas"
         ref={mountRef}
         role="img"
@@ -150,6 +150,13 @@ const HeroModel = () => {
         ))}
       </div>
       <p className="hero-model-hint">Arrastrá para girar · Probá un color</p>
+      <p className="hero-model-credit">
+        Modelo:
+        {' '}
+        <a href="https://github.com/DrLex0/print3d-funny-flexi-octopus" rel="noopener noreferrer" target="_blank">Funny Flexi Octopus, de DrLex</a>
+        {' '}
+        (CC BY 4.0, simplificado)
+      </p>
     </div>
   );
 };

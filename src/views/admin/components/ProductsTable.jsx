@@ -12,7 +12,7 @@ const ProductsTable = ({ filteredProducts }) => (
           <h5>Nombre</h5>
         </div>
         <div className="grid-col">
-          <h5>Marca</h5>
+          <h5>Categoría</h5>
         </div>
         <div className="grid-col">
           <h5>Precio</h5>
@@ -21,7 +21,7 @@ const ProductsTable = ({ filteredProducts }) => (
           <h5>Fecha agregado</h5>
         </div>
         <div className="grid-col">
-          <h5>Qty</h5>
+          <h5>Modelos</h5>
         </div>
       </div>
     )}

@@ -30,8 +30,12 @@ export const selectFilter = (products, filter) => {
       return a.name > b.name ? 1 : -1;
     } else if (filter.sortBy === 'price-desc') {
       return a.price < b.price ? 1 : -1;
+    } else if (filter.sortBy) {
+      return a.price > b.price ? 1 : -1;
     }
-    return a.price > b.price ? 1 : -1;
+    // Sin orden elegido: destacados primero y después los más nuevos
+    return (Number(Boolean(b.isFeatured)) - Number(Boolean(a.isFeatured)))
+      || ((b.dateAdded || 0) - (a.dateAdded || 0));
   });
 };
 

@@ -1,3 +1,4 @@
+import { FilterOutlined, ShoppingOutlined } from '@ant-design/icons';
 import { BasketToggle } from '@/components/basket';
 import { HOME, SIGNIN } from '@/constants/routes';
 import PropType from 'prop-types';
@@ -38,7 +39,7 @@ const Navigation = (props) => {
             >
 
               <Badge count={basketLength}>
-                <i className="fa fa-shopping-bag" style={{ fontSize: '2rem' }} />
+                <ShoppingOutlined style={{ fontSize: '2.4rem' }} />
               </Badge>
             </button>
           )}
@@ -69,7 +70,7 @@ const Navigation = (props) => {
         <SearchBar />
         <FiltersToggle>
           <button className="button-link button-small" type="button">
-            <i className="fa fa-filter" />
+            <FilterOutlined style={{ fontSize: '1.8rem' }} />
           </button>
         </FiltersToggle>
       </div>

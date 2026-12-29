@@ -11,7 +11,7 @@ const AdminSidePanel = () => (
           className="sidenavigation-menu"
           to={ADMIN_PRODUCTS}
         >
-          Products
+          Productos
         </NavLink>
       </div>
       <div className="sidenavigation-item">

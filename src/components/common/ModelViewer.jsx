@@ -66,7 +66,7 @@ const ModelViewer = ({
     sceneRef.current = scene;
 
     const camera = new THREE.PerspectiveCamera(45, w / h, 0.01, 1000);
-    camera.position.set(0, 0.2, 3.2);
+    camera.position.set(0, 1.5, 2.7);
     cameraRef.current = camera;
 
     const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
@@ -172,7 +172,7 @@ const ModelViewer = ({
         model.position.sub(center);
         model.position.y -= 0.12;
         if (maxDim > 0) {
-          const scale = 1.5 / maxDim;
+          const scale = 2 / maxDim;
           model.scale.setScalar(scale);
         }
 
@@ -191,7 +191,7 @@ const ModelViewer = ({
         sceneRef.current.add(model);
         modelRef.current = model;
 
-        if (cameraRef.current) cameraRef.current.position.set(0, 0.2, 3.2);
+        if (cameraRef.current) cameraRef.current.position.set(0, 1.5, 2.7);
         if (controlsRef.current) controlsRef.current.reset();
 
         setIsLoading(false);

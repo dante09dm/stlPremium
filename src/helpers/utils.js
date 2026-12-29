@@ -3,8 +3,8 @@ export const displayDate = (timestamp) => {
   const date = new Date(timestamp);
 
   const monthNames = [
-    'January', 'February', 'March', 'April', 'May', 'June', 'July',
-    'August', 'September', 'October', 'November', 'December'
+    'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio',
+    'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'
   ];
 
   const day = date.getDate();
@@ -12,7 +12,7 @@ export const displayDate = (timestamp) => {
   const year = date.getFullYear();
 
   // return day + ' ' + monthNames[monthIndex] + ' ' + year;
-  return `${monthNames[monthIndex]} ${day}, ${year}`;
+  return `${day} de ${monthNames[monthIndex]} de ${year}`;
 };
 
 export const displayMoney = (n) => {

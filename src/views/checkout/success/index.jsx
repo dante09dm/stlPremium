@@ -226,17 +226,17 @@ const CheckoutSuccess = () => {
 
 // ── Estilos ────────────────────────────────────────────────────────────────────
 const styles = {
-  page: { maxWidth: 600, margin: '4rem auto', padding: '0 1.5rem' },
+  page: { maxWidth: 600, margin: '0 auto', padding: '11rem 1.5rem 4rem' },
   center: {
     minHeight: '60vh', display: 'flex', flexDirection: 'column',
     alignItems: 'center', justifyContent: 'center', gap: '1rem',
-    textAlign: 'center', padding: '2rem'
+    textAlign: 'center', padding: '10rem 2rem 2rem'
   },
   title: { margin: 0, color: '#f1f5f9' },
   sub: { margin: 0, color: '#64748b', maxWidth: 360 },
   btn: { marginTop: '0.5rem' },
   header: {
-    textAlign: 'center', padding: '2rem',
+    textAlign: 'center', padding: '10rem 2rem 2rem',
     borderBottom: '1px solid #1e1e1e', marginBottom: '1.5rem'
   },
   card: {

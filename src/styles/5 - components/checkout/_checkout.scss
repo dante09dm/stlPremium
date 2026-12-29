@@ -3,7 +3,7 @@
   animation: slide-up .5s ease;
 
   @include mobile {
-    margin-top: 2rem;
+    margin-top: 10rem;
   }
 }
 
@@ -18,7 +18,7 @@
   z-index: 1;
 
   @include mobile {
-    top: 5rem;
+    top: 9rem;
   }
 }
 
@@ -97,7 +97,7 @@
 }
 
 .is-active-step .checkout-header-step {
-  background: $black;
+  background: $brand-cyan;
   color: $white;
 }
 
@@ -107,7 +107,7 @@
 }
 
 .is-active-step .checkout-header-subtitle {
-  color: $black;
+  color: $text-100;
 }
 
 .checkout-action {
