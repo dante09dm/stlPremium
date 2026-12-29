@@ -158,7 +158,7 @@ const ViewProduct = () => {
               <div className="display-header">
                 <h1>Recomendados</h1>
               </div>
-              <ProductShowcaseGrid products={recommendedProducts} skeletonCount={3} />
+              <ProductShowcaseGrid products={recommendedProducts.filter((p) => p.id !== product.id)} skeletonCount={3} />
             </div>
           )}
         </div>

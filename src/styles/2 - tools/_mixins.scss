@@ -32,3 +32,9 @@
     @content;
   }
 }
+
+@mixin laptop-down {
+  @media (max-width: $laptop) {
+    @content;
+  }
+}

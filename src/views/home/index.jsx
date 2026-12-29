@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { lazy, Suspense } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRightOutlined } from '@ant-design/icons';
 import { MessageDisplay } from '@/components/common';
@@ -14,6 +14,8 @@ import {
   useRecommendedProducts,
   useScrollTop
 } from '@/hooks';
+
+const HeroModel = lazy(() => import('@/components/common/HeroModel'));
 
 const Home = () => {
   useDocumentTitle('STL Premium | Modelos 3D para Imprimir');
@@ -78,10 +80,13 @@ const Home = () => {
               </div>
             </div>
           </div>
+          <Suspense fallback={<div className="hero-model" />}>
+            <HeroModel />
+          </Suspense>
         </section>
 
         {/* ── Productos destacados ────────────────────────────────────────── */}
-        <div style={{ padding: '0 8rem' }}>
+        <div className="home-products">
 
           {!errorFeatured && (
             <div className="display">

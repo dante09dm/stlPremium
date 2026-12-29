@@ -7,8 +7,12 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 2rem;
+  padding-top: 8rem;
   overflow: hidden;
   background: $bg-900;
+
+  @include laptop-down { flex-direction: column; padding-top: 10rem; }
 
   // Manchas de luz roja ambientales
   &::before {
@@ -41,6 +45,65 @@
   text-align: center;
   max-width: 820px;
   padding: 4rem 2rem;
+}
+
+// ─── Modelo 3D en vivo ──────────────────────────────────────────────────────
+.hero-model {
+  position: relative;
+  z-index: 2;
+  flex: 0 1 52rem;
+  min-width: 0;
+  min-height: 48rem;
+  text-align: center;
+
+  @include laptop-down {
+    flex: none;
+    width: 100%;
+    min-height: 36rem;
+    order: -1;
+  }
+}
+
+.hero-model-canvas {
+  height: 42rem;
+  cursor: grab;
+  touch-action: pan-y;
+
+  &:active { cursor: grabbing; }
+
+  canvas { display: block; }
+
+  @include laptop-down { height: 28rem; }
+}
+
+.hero-model-colors {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.hero-model-color {
+  width: 3.2rem;
+  height: 3.2rem;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 50%;
+  outline: 1px solid rgba($white, 0.2);
+  cursor: pointer;
+  transition: transform .2s ease;
+
+  &:hover { transform: scale(1.1); }
+
+  &.is-active {
+    border-color: $bg-900;
+    outline: 2px solid $brand-cyan;
+  }
+}
+
+.hero-model-hint {
+  margin-top: 1.2rem;
+  font-size: 1.2rem;
+  color: $text-200;
 }
 
 .hero-eyebrow {

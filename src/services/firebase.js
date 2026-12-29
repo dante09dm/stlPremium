@@ -122,6 +122,15 @@ class Firebase {
     }
   };
 
+  productNameExists = async (name) => {
+    const snapshot = await this.db
+      .collection("products")
+      .where("name", "==", name)
+      .limit(1)
+      .get();
+    return !snapshot.empty;
+  };
+
   getRecommendedProducts = (itemsCount = 12) => {
     return this.db
       .collection("products")

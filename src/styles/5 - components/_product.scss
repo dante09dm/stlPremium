@@ -562,7 +562,7 @@
 
 .product-display {
   width: 100%;
-  max-height: 30rem;
+  max-height: 34rem;
   border: 1px solid $border-color;
   border-radius: 12px;
   background: $bg-700;
@@ -613,4 +613,12 @@
     color: $text-300;
     font-size: 1.2rem;
   }
+}
+
+.product-display-price {
+  margin: .4rem 0 0;
+  color: $brand-cyan;
+  font-family: $font-display;
+  font-size: 1.6rem;
+  font-weight: 700;
 }
