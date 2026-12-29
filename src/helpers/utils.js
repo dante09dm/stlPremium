@@ -16,9 +16,11 @@ export const displayDate = (timestamp) => {
 };
 
 export const displayMoney = (n) => {
-  const format = new Intl.NumberFormat('en-US', {
+  const format = new Intl.NumberFormat('es-AR', {
     style: 'currency',
-    currency: 'USD'
+    currency: 'ARS',
+    minimumFractionDigits: 0,
+    maximumFractionDigits: 2
   });
 
   // or use toLocaleString()

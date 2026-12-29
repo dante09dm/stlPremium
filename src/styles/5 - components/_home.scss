@@ -6,6 +6,12 @@
   min-height: 100vh;
 }
 
+.home-products {
+  padding: 0 8rem;
+
+  @include tablet { padding: 0 2rem; }
+}
+
 .home-featured {
   margin: 5rem 8rem;
   margin-top: 10rem;

@@ -1,3 +1,4 @@
+import { displayMoney } from '@/helpers/utils';
 import PropType from 'prop-types';
 import React, { useEffect } from 'react';
 import Skeleton, { SkeletonTheme } from 'react-loading-skeleton';
@@ -51,6 +52,9 @@ const ProductFeatured = ({ product }) => {
           <p className="text-subtle text-italic">
             {product?.category || <Skeleton width={40} />}
           </p>
+          {product?.price > 0 && (
+            <p className="product-display-price">{displayMoney(product.price)}</p>
+          )}
         </div>
       </div>
     </SkeletonTheme>
@@ -62,6 +66,7 @@ ProductFeatured.propTypes = {
     id: PropType.string,
     name: PropType.string,
     category: PropType.string,
+    price: PropType.number,
     previewImageURL: PropType.string,
     models: PropType.arrayOf(PropType.shape({
       name: PropType.string,

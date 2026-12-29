@@ -44,7 +44,7 @@ const ProductItem = ({ product }) => {
 
       {/* Info */}
       <div className="product-card-content product-details" style={{ padding: '0.8rem 1rem' }}>
-        <p className="product-card-name text-overflow-ellipsis" style={{ fontSize: '1.3rem', fontWeight: 600, color: '#f1f5f9', marginBottom: '0.2rem' }}>
+        <p className="product-card-name" style={{ height: 'auto', minHeight: '2.4em', lineHeight: 1.2, textAlign: 'center', fontSize: '1.3rem', fontWeight: 600, color: '#f1f5f9', marginBottom: '0.2rem' }}>
           {product.name}
         </p>
         <p className="product-card-brand">{product.category}</p>

@@ -4,6 +4,7 @@ import { ADD_PRODUCT } from '@/constants/routes';
 import PropType from 'prop-types';
 import React from 'react';
 import { useHistory } from 'react-router-dom';
+import ImportCatalogButton from './ImportCatalogButton';
 
 const ProductsNavbar = (props) => {
   const { productsCount, totalProductsCount } = props;
@@ -25,6 +26,7 @@ const ProductsNavbar = (props) => {
           &nbsp;Más filtros
         </button>
       </FiltersToggle>
+      <ImportCatalogButton />
       <button
         className="button button-small"
         onClick={() => history.push(ADD_PRODUCT)}
